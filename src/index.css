@@ -1,0 +1,8 @@
+/* Clean CSS - all styling via Chakra UI as requested */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--chakra-colors-bg-canvas);
+  color: var(--chakra-colors-fg-default);
+}
